@@ -32,6 +32,6 @@ Software Engineer from Indonesia
 ---
 
 ## 🌐 Connect with me
-- Instagram
-- Email
-- TikTok
+- Instagram : vin_3803
+- Email     : kevvhin71@gmail.com
+- TikTok    : vin
